@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-black text-white;
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .gradient-psychedelic {
+    background: linear-gradient(
+      -45deg,
+      #0d5c00,
+      #22c55e,
+      #84cc16,
+      #bef264,
+      #6ee7b7
+    );
+    background-size: 400% 400%;
+  }
+
+  .gradient-psychedelic-radial {
+    background: radial-gradient(
+      circle at center,
+      #0d5c00 0%,
+      #22c55e 25%,
+      #84cc16 50%,
+      #bef264 75%,
+      #6ee7b7 100%
+    );
+    background-size: 200% 200%;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(
+      90deg,
+      #0d5c00,
+      #22c55e,
+      #84cc16,
+      #bef264
+    );
+    background-size: 200% auto;
+  }
+
+  .glow {
+    text-shadow: 0 0 10px currentColor,
+                 0 0 20px currentColor,
+                 0 0 30px currentColor;
+  }
+
+  .neon-border {
+    box-shadow: 0 0 10px #22c55e,
+                0 0 20px #22c55e,
+                0 0 30px #84cc16,
+                inset 0 0 10px #22c55e;
+  }
+
+  .wavy-divider {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .wavy-divider::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 120' preserveAspectRatio='none'%3E%3Cpath d='M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z' fill='%230d5c00' opacity='0.3'/%3E%3C/svg%3E") repeat-x;
+    animation: wave 10s linear infinite;
+  }
+
+  @keyframes wave {
+    0% {
+      transform: translateX(0);
+    }
+    100% {
+      transform: translateX(-1200px);
+    }
+  }
+}
