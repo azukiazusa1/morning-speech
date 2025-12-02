@@ -95,7 +95,7 @@ function App() {
             </div>
             <div className="order-first md:order-last">
               <img
-                src="/images/workout-log.png"
+                src="./images/workout-log.png"
                 alt="ワークアウトログ"
                 className="rounded-3xl shadow-2xl neon-border transform hover:scale-105 transition-transform w-64 mx-auto"
               />
@@ -155,7 +155,7 @@ function App() {
           </h2>
           <div className="bg-black bg-opacity-50 p-8 rounded-3xl neon-border backdrop-blur-sm flex flex-col items-center">
             <img
-              src="/images/heart-rate-improvement.png"
+              src="./images/heart-rate-improvement.png"
               alt="心拍数の改善"
               className="w-64 rounded-2xl shadow-2xl transform hover:scale-105 transition-transform"
             />
