@@ -329,7 +329,7 @@ function App() {
                 whileTap={{ scale: 0.95 }}
               >
                 <img
-                  src="/images/book1.jpg"
+                  src="./images/book1.jpg"
                   alt="脳を鍛えるには運動しかない!"
                   className="w-full h-auto object-cover rounded-2xl mb-6 shadow-2xl"
                 />
@@ -346,7 +346,7 @@ function App() {
                 whileTap={{ scale: 0.95 }}
               >
                 <img
-                  src="/images/book2.jpg"
+                  src="./images/book2.jpg"
                   alt="BORN TO RUN"
                   className="w-full h-auto object-cover rounded-2xl mb-6 shadow-2xl"
                 />
@@ -363,7 +363,7 @@ function App() {
                 whileTap={{ scale: 0.95 }}
               >
                 <img
-                  src="/images/book3.jpg"
+                  src="./images/book3.jpg"
                   alt="仕事に効く、脳を鍛える、スロージョギング"
                   className="w-full h-auto object-cover rounded-2xl mb-6 shadow-2xl"
                 />
