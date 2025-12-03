@@ -83,4 +83,23 @@
       transform: translateX(-1200px);
     }
   }
+
+  /* Performance optimization */
+  .will-animate {
+    will-change: transform, opacity;
+  }
+
+  /* Smooth transitions */
+  .smooth-transition {
+    transition: all 0.3s ease-in-out;
+  }
+
+  /* Respect reduced motion preferences */
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
 }
