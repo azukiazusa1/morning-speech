@@ -307,6 +307,75 @@ function App() {
         </div>
       </AnimatedSection>
 
+      {/* Books Section */}
+      <AnimatedSection variant="scaleIn">
+        <div className="relative py-32 px-4 bg-gradient-to-b from-black via-forest-900 to-black">
+          <div className="max-w-6xl mx-auto">
+            <h2 className="text-5xl md:text-6xl font-bold mb-16 text-gradient glow text-center">
+              影響を受けた本
+            </h2>
+            <motion.div
+              className="grid md:grid-cols-3 gap-8"
+              variants={containerVariants}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, amount: 0.2 }}
+            >
+              {/* Book 1 */}
+              <motion.div
+                variants={itemVariants}
+                className="bg-black bg-opacity-50 p-6 rounded-3xl neon-border backdrop-blur-sm"
+                whileHover={{ scale: 1.05, rotate: 2 }}
+                whileTap={{ scale: 0.95 }}
+              >
+                <img
+                  src="/images/book1.jpg"
+                  alt="脳を鍛えるには運動しかない!"
+                  className="w-full h-auto object-cover rounded-2xl mb-6 shadow-2xl"
+                />
+                <p className="text-lg text-white opacity-90">
+                  運動は脳にポジティブな影響を及ぼす。
+                </p>
+              </motion.div>
+
+              {/* Book 2 */}
+              <motion.div
+                variants={itemVariants}
+                className="bg-black bg-opacity-50 p-6 rounded-3xl neon-border backdrop-blur-sm"
+                whileHover={{ scale: 1.05, rotate: -2 }}
+                whileTap={{ scale: 0.95 }}
+              >
+                <img
+                  src="/images/book2.jpg"
+                  alt="BORN TO RUN"
+                  className="w-full h-auto object-cover rounded-2xl mb-6 shadow-2xl"
+                />
+                <p className="text-lg text-white opacity-90">
+                  人間の祖先は長距離を走ることで獲物を捉えていた。走るのは人間の本能。
+                </p>
+              </motion.div>
+
+              {/* Book 3 */}
+              <motion.div
+                variants={itemVariants}
+                className="bg-black bg-opacity-50 p-6 rounded-3xl neon-border backdrop-blur-sm"
+                whileHover={{ scale: 1.05, rotate: 2 }}
+                whileTap={{ scale: 0.95 }}
+              >
+                <img
+                  src="/images/book3.jpg"
+                  alt="仕事に効く、脳を鍛える、スロージョギング"
+                  className="w-full h-auto object-cover rounded-2xl mb-6 shadow-2xl"
+                />
+                <p className="text-lg text-white opacity-90">
+                  スロージョギングが脳を活性化する。ゆっくり走るだけでも効果大。
+                </p>
+              </motion.div>
+            </motion.div>
+          </div>
+        </div>
+      </AnimatedSection>
+
       {/* Interactive Footer - Question */}
       <AnimatedSection variant="fadeInDown">
         <div className="relative py-32 px-4 gradient-psychedelic animate-gradient">
